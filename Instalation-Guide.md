@@ -1,1 +1,2 @@
 - Ubuntu Desktop (Ubuntu 16.04.2 LTS)
+- Follow https://github.com/OP-TEE/build
