@@ -38,6 +38,7 @@ Download Genode here - https://github.com/genodelabs/genode/tree/16.08
        # bootm addr
 
 Example:
+
        # ext2load mmc 0:1 0x71000000 /uImage
        # bootm 0x71000000
 
