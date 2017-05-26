@@ -10,7 +10,7 @@ e.g. :
 
 2. Make an entry to calls.S with path given below
 	
-        path: /arch/arm/kernel/calls.S
+       path: /arch/arm/kernel/calls.S
 
 e.g. :
   	CALL(sys_my_smc) (the position has to be same as the system call number i.e., 366)
