@@ -1,1 +1,1 @@
-Welcome to the MasterThesis wiki!
+Welcome to the ITZ wiki!
